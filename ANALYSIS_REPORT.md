@@ -222,32 +222,148 @@ biological mechanism is claimed from the transcriptomic pattern alone.
 
 ---
 
-## 7. Functional enrichment (Step 7) — not computationally performed
+## 7. Functional enrichment and biological interpretation (Step 7)
 
-GO (BP/MF/CC) and KEGG enrichment per cluster was **not run**: outbound
-network access to both candidate services (Enrichr, g:Profiler) was
-tested directly and confirmed **blocked by organization egress policy**
-(HTTP 403 "policy denial," not a transient error — see proxy diagnostics
-in `results/enrichment/README_enrichment_limitation.md`), and no offline
-GO/KEGG annotation database is available in this environment. Per the
-explicit "do not invent pathway annotations" rule, no fabricated GO/KEGG
-terms are reported anywhere in this analysis.
+### 7.1 Gene identifier type and annotation database choice
 
-Instead, everything needed to run real enrichment externally in one step
-was prepared:
-- Per-cluster gene lists: `results/enrichment/cluster_gene_lists/`
-- **Custom background gene universe** (343-gene panel union — see
-  methodological note below): `results/enrichment/background_gene_universe.txt`
-- Ready-to-run templates: `analysis/scripts/07_enrichment_template.R`
-  (clusterProfiler + org.Mm.eg.db, preferred) and `.py` (gseapy alternative)
+The `Gene.Name` column in all three input files contains **mouse gene
+symbols** (e.g., `Itgax, Cd74, Il1b`), not Ensembl IDs — confirmed by
+direct inspection in Step 1 (MGI-style capitalization: first letter
+capitalized, rest lowercase, e.g. `Csf1r` not `CSF1R`/`csf1r`). Accordingly,
+any enrichment analysis of this gene list must use **mouse-specific
+annotation resources** (`org.Mm.eg.db`, mouse GO/Reactome/KEGG gene sets),
+never human annotations — there is no documented reason to substitute
+human annotations here, and doing so would risk species-mismatched gene
+symbol collisions.
 
-**Methodological note:** this panel is pre-selected for immune content, so
-enrichment run with the *default whole-genome background* would trivially
-"enrich" every cluster for generic immune terms regardless of biological
-signal (ascertainment bias). Both templates are pre-configured to use the
-panel itself as the statistical background instead — see
-`results/enrichment/README_enrichment_limitation.md` for the full
-rationale before running them.
+### 7.2 Statistical enrichment — not computationally performed
+
+GO (BP/MF/CC), Reactome, and KEGG enrichment per cluster was **not run**
+in this environment. This was checked in two rounds:
+
+1. Enrichr (`maayanlab.cloud`) and g:Profiler (`biit.cs.ut.ee`) — both
+   blocked.
+2. When asked to instead use Reactome/GO/KEGG directly via standard
+   programmatic packages (`goatools`, `clusterProfiler`, `ReactomePA`,
+   `bioservices`, etc.), **every one of their required hosts was tested
+   individually and every one is also blocked**: `reactome.org`,
+   `geneontology.org`, `purl.obolibrary.org`, `ftp.ncbi.nlm.nih.gov`,
+   `rest.kegg.jp`, `bioconductor.org`, `cran.r-project.org`,
+   `*.ensembl.org`. All are confirmed **organization egress policy
+   denials** (HTTP 403 on CONNECT), not transient failures. R is not
+   installed in this environment at all, and no PyPI package bundles a
+   usable offline snapshot of these gene sets. **The blocker is network
+   egress policy, not the choice of tool, package, or database** — no
+   combination of programmatic resources can produce real enrichment
+   statistics in this session. Full diagnostic detail:
+   `results/enrichment/README_enrichment_limitation.md`.
+
+Per the explicit "do not fabricate or approximate KEGG [or GO/Reactome]
+results" rule, no invented pathway names, term IDs, p-values, or FDR
+values are reported anywhere in this analysis.
+
+**What was prepared for running this externally** (unchanged, still
+valid): per-cluster gene lists (`results/enrichment/cluster_gene_lists/`),
+a **custom background gene universe** — the 343-gene panel union, not the
+whole genome (`results/enrichment/background_gene_universe.txt`) — and
+ready-to-run templates (`analysis/scripts/07_enrichment_template.R`,
+preferred, and `.py`). The custom background matters because this panel is
+pre-selected for immune/neuroinflammation content: enrichment against a
+default whole-genome background would trivially "enrich" every cluster for
+generic immune terms regardless of real biological signal (ascertainment
+bias). Both templates are pre-configured with `universe`/`background` set
+to the panel, not the genome.
+
+### 7.3 Qualitative biological interpretation (explicitly NOT statistical enrichment)
+
+Given the above hard network constraint, the data owner was asked directly
+how to proceed and **chose a qualitative, literature/domain-knowledge-based
+synthesis of gene function in place of statistical enrichment.** The full
+version with complete gene-to-category tables for all 198 clustered genes
+is in `results/enrichment/qualitative_biological_interpretation.md`;
+summarized here.
+
+**This section reports no p-values, FDR, odds ratios, or GO/Reactome term
+IDs.** It groups each cluster's genes by well-established, textbook-level
+molecular function (UniProt/MGI-level knowledge — genes like `Nos2`/iNOS,
+`Trem2`, `C1qa`, MHC-II `H2-Aa/Ab1/Eb1`, `Fcgr1/3/4`), and synthesizes what
+they have in common. Treat every claim below as descriptive domain
+knowledge, not a validated statistical result.
+
+#### Cluster 1 (n=99) — early up (7 DPI), reversing toward down by 60 DPI
+
+Dominated by **immune-receptor and signal-transduction machinery** rather
+than terminal effectors: Fc receptors (`Fcgr1/3/4, Fcgrt`), TLRs
+(`Tlr3/5/9`), NF-κB/MAPK cascade components (`Nfkb1, Chuk, Ikbkg, Tbk1,
+Mapk14`), a broad cytokine-receptor set (`Il6ra/Il6st/Il7r/Il10ra/Il17ra/
+Il21r, Ifnar2, Ifngr1`), lymphocyte-lineage transcription factors
+(`Batf/Batf3, Ikzf1/2/4, Nfatc1/2, Irf5/8`), and costimulatory/TNFRSF
+molecules (`Cd86, Icosl, Tnfrsf13b/14/17`). **Common theme:** the
+upstream receptor/signaling toolkit cells use to detect and transduce
+injury/danger signals, spanning both innate (microglial) and adaptive
+immune biology — notably *not* enriched for terminal effectors like
+`Nos2`/`Ptgs2` (those dominate Cluster 3 instead). **Relation to temporal
+pattern:** induction of this receptor/signaling apparatus early, fading
+and reversing by the chronic phase, is consistent with a priming/sensing
+phase preceding a later effector phase — a descriptive association, not a
+mechanistic claim.
+
+#### Cluster 3 (n=65) — down through 14 DPI, sharp reversal to strong up by 60 DPI
+
+Dominated by **canonical pro-inflammatory, antigen-presenting "reactive
+microglia" effector genes**: `Nos2` (iNOS), `Ptgs2` (COX-2), `Cybb`
+(NADPH oxidase), the `S100a8`/`S100a9` alarmin pair, the full MHC-II
+presentation module (`H2-Aa/Ab1/Eb1` + `Cd74`), complement (`C3, C4a`),
+and a broad chemokine set (`Ccl2, Ccl22, Ccl8, Cxcl1, Cxcl11, Cxcl12/
+Cxcr4`). **Common theme:** the molecular signature most associated in the
+literature with an activated, antigen-presenting, pro-inflammatory
+microglial/macrophage state — effector enzymes, antigen presentation,
+complement, and chemokines together — contrasting with Cluster 1's
+upstream receptor toolkit. **Relation to temporal pattern:** this effector
+program trends slightly *below* baseline through the subacute phase but is
+strongly induced by 60 DPI, consistent with the independently
+well-documented phenomenon of delayed/chronic neuroinflammatory microglial
+activation persisting long after the acute TBI injury phase — stated as
+consistent with that literature, not as this dataset proving the same
+mechanism.
+
+#### Cluster 4 (n=30) — biphasic/oscillating, no strong net direction
+
+Mixes activating chemokine/interferon signaling (`Ccl3, Ccl4, Stat1,
+Jak1, Irf1, Ifih1, Bst2`) with several well-known **negative-feedback
+regulators of inflammation**: `Socs3`, `Tnfaip3`/A20, `Relb`. **Common
+theme:** the co-occurrence of activating and restraining genes,
+distinguishing this cluster from Clusters 1 and 3 (which lack a comparable
+negative-regulator signature), is plausibly consistent with a homeostatic
+feedback/regulatory module. **Relation to temporal pattern:** the
+non-monotonic, modest-effect-size trajectory fits a regulatory-damping
+interpretation better than a single directional program, but this
+interpretation is held with more caution than Clusters 1 and 3's clearer
+patterns.
+
+#### Cluster 2 (n=4) — early down, converts to sustained up *(low confidence, n=4)*
+
+`Cd36` and `Msr1` are both scavenger receptors mediating phagocytic uptake
+of lipids/debris; `Tgfbi` is a TGF-β-associated extracellular-matrix/
+remodeling gene; `Bst1` is a myeloid adhesion/migration-associated gene.
+**Common theme:** scavenger-receptor-mediated phagocytic clearance
+co-occurring with a remodeling-associated gene, consistent with delayed
+engagement of a clearance/remodeling program. With only 4 genes this
+pattern is suggestive, not robust.
+
+#### Cross-cluster synthesis
+
+Clusters 1 and 3 form a striking complementary pair: Cluster 1 (upstream
+receptors/signal transduction, both innate and adaptive) rises early and
+fades, while Cluster 3 (downstream inflammatory/antigen-presenting
+effectors) is initially subdued and rises sharply by the chronic
+timepoint. Read together with Section 6's finding of zero genes
+significant in the same direction at all three timepoints and 28
+direction-flip genes, the qualitative gene-function groupings reinforce
+that this dataset's dominant signal is a **temporal handoff from receptor/
+signaling induction to effector-program induction**, rather than a single
+persistent injury signature — again, a descriptive pattern grounded in
+gene identity and trajectory shape, not a claim about causal sequence.
 
 ---
 
@@ -259,7 +375,8 @@ results/
     summaries/        data QC report, DEG summary table
     overlap/          cross-timepoint region membership/counts, direction-flip QC
     trajectories/      gene x timepoint logFC matrix, cluster assignments/summary
-    enrichment/        gene lists, background universe, limitation writeup
+    enrichment/        gene lists, background universe, limitation writeup,
+                       qualitative_biological_interpretation.md
 figures/
     volcano/          PNG + PDF, all 3 timepoints
     overlap/          UpSet + Venn, up/down, PNG + PDF
@@ -303,9 +420,16 @@ maximum average silhouette width over k∈[3,8]; validated against k-means
 (ARI=0.656). Full justification in Section 6 and in
 `analysis/scripts/05_longitudinal_clustering.py`.
 
-**Enrichment method:** not run in this environment (Section 7); ready-to-
-run templates use `clusterProfiler::enrichGO`/`enrichKEGG` (R) or
-`gseapy.enrich` (Python), both with a custom (panel) background.
+**Enrichment method:** not run in this environment (Section 7.2) —
+verified blocked at the network-policy level for Enrichr, g:Profiler,
+Reactome, GO, NCBI, KEGG, Bioconductor, CRAN, and Ensembl alike, plus R is
+not installed here; ready-to-run templates use
+`clusterProfiler::enrichGO`/`enrichKEGG` (R) or `gseapy.enrich` (Python),
+both with a custom (panel) background. In place of statistical enrichment,
+Section 7.3 reports a qualitative, literature/domain-knowledge-based gene-
+function synthesis, explicitly labeled as non-statistical throughout (no
+p-values, FDR, or GO/Reactome term IDs) — chosen by the data owner after
+being informed of the network constraint.
 
 **Key assumptions and exclusions:**
 1. "acute" file = 7 DPI (confirmed with data owner, not inferable from data).
@@ -319,3 +443,9 @@ run templates use `clusterProfiler::enrichGO`/`enrichKEGG` (R) or
    `results/overlap/direction_flip_genes.csv`.
 6. All descriptive temporal-pattern labels (Section 6) are trajectory-shape
    descriptions, not causal biological claims.
+7. Section 7.3's biological interpretation is qualitative domain knowledge,
+   not a statistical enrichment result — it should not be cited or reused
+   as if it were the output of a hypergeometric/Fisher's-exact test.
+8. Gene identifiers are mouse gene symbols throughout (confirmed in 7.1);
+   only mouse-specific annotation resources are referenced anywhere in
+   this report.
