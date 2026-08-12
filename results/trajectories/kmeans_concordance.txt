@@ -1,0 +1,3 @@
+Secondary robustness check: k-means (k=4, z-scored profiles, random_state=0, n_init=20) vs. primary hierarchical clustering.
+Adjusted Rand Index (ARI) = 0.656
+(ARI=1 -> identical partitions; ARI=0 -> random agreement.)

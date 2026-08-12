@@ -1,0 +1,5 @@
+cluster,n_genes,pattern_description,file
+1,99,"Direction reversal: upregulated at 7 DPI, downregulated by 60 DPI (sign flip over time)",cluster_1_genes.txt
+2,4,"Direction reversal: downregulated at 7 DPI, upregulated by 60 DPI (sign flip over time)",cluster_2_genes.txt
+3,65,"Direction reversal: downregulated at 7 DPI, upregulated by 60 DPI (sign flip over time)",cluster_3_genes.txt
+4,30,Biphasic/oscillating pattern without a consistent monotonic direction,cluster_4_genes.txt

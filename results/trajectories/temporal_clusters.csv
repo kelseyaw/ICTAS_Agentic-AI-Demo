@@ -1,0 +1,199 @@
+Gene,logFC_7DPI,logFC_14DPI,logFC_60DPI,cluster,pattern_description,adjusted_p_value_7DPI,adjusted_p_value_14DPI,adjusted_p_value_60DPI
+Abl1,0.9852,0.761045,-1.157188,1,"Direction reversal: upregulated at 7 DPI, downregulated by 60 DPI (sign flip over time)",0.0253,0.059183,0.021978
+Batf,0.05007,-1.165029,-2.233543,1,"Direction reversal: upregulated at 7 DPI, downregulated by 60 DPI (sign flip over time)",0.9478,0.22355,0.025482
+Bid,1.17943,0.736052,-0.8653052,1,"Direction reversal: upregulated at 7 DPI, downregulated by 60 DPI (sign flip over time)",0.02008,0.113719,0.050001
+Batf3,1.02224,0.63524,-0.0906404,1,"Direction reversal: upregulated at 7 DPI, downregulated by 60 DPI (sign flip over time)",0.03774,0.245144,0.900218
+Blnk,0.83566,-0.306219,-0.0871181,1,"Direction reversal: upregulated at 7 DPI, downregulated by 60 DPI (sign flip over time)",0.03741,0.505102,0.877844
+C1qbp,-0.01801,0.176978,-0.9792174,1,"Direction reversal: upregulated at 7 DPI, downregulated by 60 DPI (sign flip over time)",0.93988,0.737087,0.015492
+C1qb,0.55991,-0.23456,-0.0858436,1,"Direction reversal: upregulated at 7 DPI, downregulated by 60 DPI (sign flip over time)",0.02966,0.388416,0.816351
+Btk,0.86424,0.352039,-0.4046689,1,"Direction reversal: upregulated at 7 DPI, downregulated by 60 DPI (sign flip over time)",0.02008,0.264045,0.237571
+Casp8,0.8193,0.524363,-0.3635179,1,"Direction reversal: upregulated at 7 DPI, downregulated by 60 DPI (sign flip over time)",0.02632,0.170077,0.366452
+Ccl6,0.62373,0.194794,-0.2302876,1,"Direction reversal: upregulated at 7 DPI, downregulated by 60 DPI (sign flip over time)",0.02632,0.558053,0.515211
+Cd164,0.98138,0.271176,-0.4005063,1,"Direction reversal: upregulated at 7 DPI, downregulated by 60 DPI (sign flip over time)",0.0253,0.508699,0.325587
+Ccr5,1.14113,0.848981,-0.1406525,1,"Direction reversal: upregulated at 7 DPI, downregulated by 60 DPI (sign flip over time)",0.02008,0.04275,0.755563
+Casp1,0.45514,-0.191503,-3.50295,1,"Direction reversal: upregulated at 7 DPI, downregulated by 60 DPI (sign flip over time)",0.13158,0.725199,0.017326
+Casp2,0.85303,1.125712,-0.9743528,1,"Direction reversal: upregulated at 7 DPI, downregulated by 60 DPI (sign flip over time)",0.02632,0.098327,0.084203
+Card9,0.89113,0.79973,-0.309921,1,"Direction reversal: upregulated at 7 DPI, downregulated by 60 DPI (sign flip over time)",0.02632,0.076023,0.49037
+Cd3eap,1.06879,1.783893,-0.8243884,1,"Direction reversal: upregulated at 7 DPI, downregulated by 60 DPI (sign flip over time)",0.02632,0.081025,0.070836
+Cul9,1.12958,0.690465,-1.1063559,1,"Direction reversal: upregulated at 7 DPI, downregulated by 60 DPI (sign flip over time)",0.03873,0.228432,0.056437
+Cebpb,0.06399,-0.412799,-1.1219696,1,"Direction reversal: upregulated at 7 DPI, downregulated by 60 DPI (sign flip over time)",0.85591,0.202389,0.018595
+Chuk,0.8758,0.688123,-0.3288344,1,"Direction reversal: upregulated at 7 DPI, downregulated by 60 DPI (sign flip over time)",0.02587,0.041194,0.364336
+Cfh,0.67542,0.236532,-0.8710807,1,"Direction reversal: upregulated at 7 DPI, downregulated by 60 DPI (sign flip over time)",0.02882,0.482559,0.029391
+Cmklr1,0.66916,0.21962,-0.1917887,1,"Direction reversal: upregulated at 7 DPI, downregulated by 60 DPI (sign flip over time)",0.02882,0.508699,0.6175
+Csf2rb,0.40855,-0.104871,-0.9928247,1,"Direction reversal: upregulated at 7 DPI, downregulated by 60 DPI (sign flip over time)",0.15043,0.799348,0.027432
+Csf1r,0.84589,0.293508,-0.17801,1,"Direction reversal: upregulated at 7 DPI, downregulated by 60 DPI (sign flip over time)",0.02604,0.451603,0.679624
+Csf1,-0.39649,-1.397593,-1.349256,1,"Direction reversal: upregulated at 7 DPI, downregulated by 60 DPI (sign flip over time)",0.14221,0.003668,0.021978
+Cd82,0.71084,-0.256256,-0.0618253,1,"Direction reversal: upregulated at 7 DPI, downregulated by 60 DPI (sign flip over time)",0.02632,0.482559,0.883081
+Cx3cr1,1.0396,0.305895,-0.4588858,1,"Direction reversal: upregulated at 7 DPI, downregulated by 60 DPI (sign flip over time)",0.02008,0.407521,0.231001
+Csf3r,0.99268,-0.137824,-0.3876954,1,"Direction reversal: upregulated at 7 DPI, downregulated by 60 DPI (sign flip over time)",0.0254,0.761755,0.350855
+Clec5a,0.56007,-0.003973,-0.3429539,1,"Direction reversal: upregulated at 7 DPI, downregulated by 60 DPI (sign flip over time)",0.02663,0.989226,0.257683
+Cd86,0.66301,-0.508202,-0.2358828,1,"Direction reversal: upregulated at 7 DPI, downregulated by 60 DPI (sign flip over time)",0.03242,0.222133,0.569321
+Cd81,0.54207,0.129694,-0.0317699,1,"Direction reversal: upregulated at 7 DPI, downregulated by 60 DPI (sign flip over time)",0.03741,0.676532,0.930647
+Entpd1,1.09935,0.010048,-0.054494,1,"Direction reversal: upregulated at 7 DPI, downregulated by 60 DPI (sign flip over time)",0.02008,0.981449,0.907325
+Fcgr1,0.75181,0.248345,-0.7298181,1,"Direction reversal: upregulated at 7 DPI, downregulated by 60 DPI (sign flip over time)",0.0253,0.460002,0.040821
+Lilra5,0.68415,0.488644,-1.7191283,1,"Direction reversal: upregulated at 7 DPI, downregulated by 60 DPI (sign flip over time)",0.09119,0.48802,0.017326
+Ikzf2,1.23946,0.155229,-0.2402561,1,"Direction reversal: upregulated at 7 DPI, downregulated by 60 DPI (sign flip over time)",0.0253,0.777962,0.679624
+Ikzf1,0.96352,0.778484,-0.1089928,1,"Direction reversal: upregulated at 7 DPI, downregulated by 60 DPI (sign flip over time)",0.03357,0.125747,0.866606
+Il10ra,0.88756,-0.155902,-0.0755915,1,"Direction reversal: upregulated at 7 DPI, downregulated by 60 DPI (sign flip over time)",0.02632,0.724821,0.877844
+Il17ra,0.74369,0.284361,-0.8047515,1,"Direction reversal: upregulated at 7 DPI, downregulated by 60 DPI (sign flip over time)",0.02632,0.459691,0.043988
+Il16,1.14933,0.396185,0.1705341,1,"Direction reversal: upregulated at 7 DPI, downregulated by 60 DPI (sign flip over time)",0.02632,0.48802,0.790414
+Il7r,0.94969,0.8911,0.2862377,1,"Direction reversal: upregulated at 7 DPI, downregulated by 60 DPI (sign flip over time)",0.02008,0.049685,0.419737
+Il21r,0.95365,0.070835,-2.1541168,1,"Direction reversal: upregulated at 7 DPI, downregulated by 60 DPI (sign flip over time)",0.02513,0.890125,0.003176
+Il6st,0.82097,0.491685,0.2464081,1,"Direction reversal: upregulated at 7 DPI, downregulated by 60 DPI (sign flip over time)",0.02632,0.226625,0.543494
+Il6ra,1.09729,0.282469,0.0846347,1,"Direction reversal: upregulated at 7 DPI, downregulated by 60 DPI (sign flip over time)",0.02008,0.48802,0.874886
+Lcp2,0.72326,-0.11021,-0.4700376,1,"Direction reversal: upregulated at 7 DPI, downregulated by 60 DPI (sign flip over time)",0.03886,0.904385,0.330712
+Lair1,1.01539,0.69233,-0.535876,1,"Direction reversal: upregulated at 7 DPI, downregulated by 60 DPI (sign flip over time)",0.02008,0.080591,0.199785
+Irf5,0.9073,-0.083084,-0.251335,1,"Direction reversal: upregulated at 7 DPI, downregulated by 60 DPI (sign flip over time)",0.02587,0.874226,0.567405
+Irf8,0.74995,-0.104508,-0.9298709,1,"Direction reversal: upregulated at 7 DPI, downregulated by 60 DPI (sign flip over time)",0.02632,0.800927,0.029391
+Irgm1,0.59413,-0.03465,-0.1489866,1,"Direction reversal: upregulated at 7 DPI, downregulated by 60 DPI (sign flip over time)",0.04082,0.944268,0.711377
+Irak1,0.6205,0.16468,-4.67e-05,1,"Direction reversal: upregulated at 7 DPI, downregulated by 60 DPI (sign flip over time)",0.02604,0.550503,0.999828
+Hfe,0.65364,0.344021,0.0033102,1,"Direction reversal: upregulated at 7 DPI, downregulated by 60 DPI (sign flip over time)",0.02632,0.272432,0.997243
+Itgb2,0.19369,0.018323,-1.2618027,1,"Direction reversal: upregulated at 7 DPI, downregulated by 60 DPI (sign flip over time)",0.41483,0.966197,0.011668
+Ikzf4,0.69799,0.069839,-2.1533997,1,"Direction reversal: upregulated at 7 DPI, downregulated by 60 DPI (sign flip over time)",0.26409,0.944946,0.033212
+Icosl,0.64353,-0.087406,-0.8004247,1,"Direction reversal: upregulated at 7 DPI, downregulated by 60 DPI (sign flip over time)",0.03739,0.830577,0.048126
+Ifnar2,0.66384,-0.125077,-0.2658854,1,"Direction reversal: upregulated at 7 DPI, downregulated by 60 DPI (sign flip over time)",0.02903,0.740248,0.507865
+Ifngr1,0.97417,0.239659,-0.3417791,1,"Direction reversal: upregulated at 7 DPI, downregulated by 60 DPI (sign flip over time)",0.02008,0.48802,0.365041
+Ikbkap,0.7641,0.625641,-0.2557885,1,"Direction reversal: upregulated at 7 DPI, downregulated by 60 DPI (sign flip over time)",0.03815,0.076023,0.57052
+Ikbkg,0.8297,0.658228,0.0985349,1,"Direction reversal: upregulated at 7 DPI, downregulated by 60 DPI (sign flip over time)",0.0253,0.113719,0.829003
+Fcgr3,0.76388,-0.24572,-3.0264992,1,"Direction reversal: upregulated at 7 DPI, downregulated by 60 DPI (sign flip over time)",0.02008,0.48802,0.00038
+H2-Ob,0.90083,0.265209,0.3472356,1,"Direction reversal: upregulated at 7 DPI, downregulated by 60 DPI (sign flip over time)",0.03357,0.52816,0.447324
+Fcgrt,0.59213,0.333971,0.0015806,1,"Direction reversal: upregulated at 7 DPI, downregulated by 60 DPI (sign flip over time)",0.04204,0.394302,0.998383
+Gpr183,0.99478,0.841624,-0.7447523,1,"Direction reversal: upregulated at 7 DPI, downregulated by 60 DPI (sign flip over time)",0.02513,0.059183,0.098975
+Fcgr4,0.30958,-0.207513,-1.186634,1,"Direction reversal: upregulated at 7 DPI, downregulated by 60 DPI (sign flip over time)",0.38433,0.690469,0.043988
+Map4k4,0.65587,0.074942,-0.9118888,1,"Direction reversal: upregulated at 7 DPI, downregulated by 60 DPI (sign flip over time)",0.02632,0.862976,0.017326
+Map4k2,0.85067,0.335841,0.1826471,1,"Direction reversal: upregulated at 7 DPI, downregulated by 60 DPI (sign flip over time)",0.03883,0.485593,0.744217
+Ly86,0.3092,0.046159,-0.9908877,1,"Direction reversal: upregulated at 7 DPI, downregulated by 60 DPI (sign flip over time)",0.13158,0.896467,0.011668
+Ski,0.70305,0.245617,0.0459665,1,"Direction reversal: upregulated at 7 DPI, downregulated by 60 DPI (sign flip over time)",0.02882,0.48802,0.907325
+Smad3,1.03245,0.502517,-0.6294048,1,"Direction reversal: upregulated at 7 DPI, downregulated by 60 DPI (sign flip over time)",0.02008,0.114236,0.089852
+Tcf4,0.88718,0.218485,0.0092181,1,"Direction reversal: upregulated at 7 DPI, downregulated by 60 DPI (sign flip over time)",0.0254,0.564655,0.986669
+Tbk1,0.79141,0.202865,-1.4247978,1,"Direction reversal: upregulated at 7 DPI, downregulated by 60 DPI (sign flip over time)",0.03077,0.631238,0.011668
+Tagap,1.13408,0.821655,-0.414436,1,"Direction reversal: upregulated at 7 DPI, downregulated by 60 DPI (sign flip over time)",0.02008,0.039536,0.336942
+Tal1,0.8902,0.583149,0.5991873,1,"Direction reversal: upregulated at 7 DPI, downregulated by 60 DPI (sign flip over time)",0.0254,0.2293,0.098975
+Stat6,0.60317,-0.240005,-0.0280761,1,"Direction reversal: upregulated at 7 DPI, downregulated by 60 DPI (sign flip over time)",0.04541,0.497698,0.946987
+Src,0.96873,-0.132911,-0.6994956,1,"Direction reversal: upregulated at 7 DPI, downregulated by 60 DPI (sign flip over time)",0.0253,0.759143,0.15355
+Tnf,-0.75037,-0.86524,-0.8445299,1,"Direction reversal: upregulated at 7 DPI, downregulated by 60 DPI (sign flip over time)",0.04404,0.101914,0.106801
+Tnfrsf13b,0.84812,0.795915,-0.1205314,1,"Direction reversal: upregulated at 7 DPI, downregulated by 60 DPI (sign flip over time)",0.02008,0.054091,0.76394
+Tnfrsf14,0.99695,0.226333,-0.0713833,1,"Direction reversal: upregulated at 7 DPI, downregulated by 60 DPI (sign flip over time)",0.02587,0.565658,0.877844
+Tlr9,1.0123,-0.130339,-0.0737026,1,"Direction reversal: upregulated at 7 DPI, downregulated by 60 DPI (sign flip over time)",0.02008,0.774313,0.877844
+Tlr3,1.07527,0.409973,0.1420043,1,"Direction reversal: upregulated at 7 DPI, downregulated by 60 DPI (sign flip over time)",0.02008,0.34897,0.756361
+Tlr5,1.85517,1.436073,-0.1182731,1,"Direction reversal: upregulated at 7 DPI, downregulated by 60 DPI (sign flip over time)",0.02008,0.066614,0.860431
+Tgfbr1,1.10638,0.151875,-0.1444779,1,"Direction reversal: upregulated at 7 DPI, downregulated by 60 DPI (sign flip over time)",0.02008,0.730283,0.759999
+Psmc2,0.50276,0.536924,-0.5186461,1,"Direction reversal: upregulated at 7 DPI, downregulated by 60 DPI (sign flip over time)",0.03492,0.059183,0.152301
+Psmb7,-0.17087,-0.271924,-1.0472053,1,"Direction reversal: upregulated at 7 DPI, downregulated by 60 DPI (sign flip over time)",0.55157,0.518816,0.021978
+Psmb10,0.67361,0.389609,-0.3659871,1,"Direction reversal: upregulated at 7 DPI, downregulated by 60 DPI (sign flip over time)",0.03741,0.459926,0.265449
+Prkcd,0.89428,0.043003,-0.1490113,1,"Direction reversal: upregulated at 7 DPI, downregulated by 60 DPI (sign flip over time)",0.02632,0.944153,0.761949
+Pou2f2,1.03992,0.478594,-0.674403,1,"Direction reversal: upregulated at 7 DPI, downregulated by 60 DPI (sign flip over time)",0.02008,0.22355,0.067821
+Ptpn2,0.9273,-0.702197,-0.9726786,1,"Direction reversal: upregulated at 7 DPI, downregulated by 60 DPI (sign flip over time)",0.03357,0.066614,0.033706
+Ptpn6,0.57353,-0.176552,-0.1378031,1,"Direction reversal: upregulated at 7 DPI, downregulated by 60 DPI (sign flip over time)",0.02882,0.572044,0.679624
+Rae1,0.78185,0.383197,-0.2357184,1,"Direction reversal: upregulated at 7 DPI, downregulated by 60 DPI (sign flip over time)",0.02632,0.245144,0.518179
+Pdgfb,0.91074,-0.107103,-0.3322272,1,"Direction reversal: upregulated at 7 DPI, downregulated by 60 DPI (sign flip over time)",0.0253,0.808969,0.404155
+Nfatc1,1.01286,0.480744,-0.0795928,1,"Direction reversal: upregulated at 7 DPI, downregulated by 60 DPI (sign flip over time)",0.02632,0.341499,0.892834
+Nfatc2,1.05099,0.298278,-0.5176238,1,"Direction reversal: upregulated at 7 DPI, downregulated by 60 DPI (sign flip over time)",0.02145,0.481243,0.223176
+Zeb1,0.68406,0.214995,0.0776024,1,"Direction reversal: upregulated at 7 DPI, downregulated by 60 DPI (sign flip over time)",0.04354,0.665651,0.892834
+Xcl1,1.03596,0.855932,-0.6334851,1,"Direction reversal: upregulated at 7 DPI, downregulated by 60 DPI (sign flip over time)",0.02903,0.353237,0.286002
+Trp53,0.71217,0.702799,-0.0533405,1,"Direction reversal: upregulated at 7 DPI, downregulated by 60 DPI (sign flip over time)",0.02632,0.130752,0.904009
+Tgfbr2,0.80169,-0.013132,0.1691328,1,"Direction reversal: upregulated at 7 DPI, downregulated by 60 DPI (sign flip over time)",0.02587,0.973954,0.679624
+Tnfrsf17,1.63607,0.611938,-0.2674539,1,"Direction reversal: upregulated at 7 DPI, downregulated by 60 DPI (sign flip over time)",0.02061,0.22355,0.609228
+Traf5,0.95794,0.092746,0.1864666,1,"Direction reversal: upregulated at 7 DPI, downregulated by 60 DPI (sign flip over time)",0.02632,0.866949,0.710754
+Mapk14,0.96687,0.492158,-0.4471009,1,"Direction reversal: upregulated at 7 DPI, downregulated by 60 DPI (sign flip over time)",0.0253,0.201439,0.261462
+Ncf4,0.68116,0.35081,-0.085193,1,"Direction reversal: upregulated at 7 DPI, downregulated by 60 DPI (sign flip over time)",0.02632,0.196158,0.859252
+Nfkb1,0.70725,-0.18792,-1.8056577,1,"Direction reversal: upregulated at 7 DPI, downregulated by 60 DPI (sign flip over time)",0.05648,0.676458,0.003675
+Msr1,-1.62607,-0.000282,0.1896383,2,"Direction reversal: downregulated at 7 DPI, upregulated by 60 DPI (sign flip over time)",0.02008,0.999336,0.744217
+Tgfbi,-0.94307,0.591352,0.6636679,2,"Direction reversal: downregulated at 7 DPI, upregulated by 60 DPI (sign flip over time)",0.02008,0.196158,0.043988
+Cd36,-1.14738,0.560609,-0.0138877,2,"Direction reversal: downregulated at 7 DPI, upregulated by 60 DPI (sign flip over time)",0.02008,0.448136,0.984662
+Bst1,-2.12295,0.807668,1.7547498,2,"Direction reversal: downregulated at 7 DPI, upregulated by 60 DPI (sign flip over time)",0.02587,0.55626,0.05335
+Ifi35,-0.17725,-0.816823,0.7055362,3,"Direction reversal: downregulated at 7 DPI, upregulated by 60 DPI (sign flip over time)",0.50372,0.03557,0.06793
+Cxcl12,-0.19846,-0.665944,2.1056763,3,"Direction reversal: downregulated at 7 DPI, upregulated by 60 DPI (sign flip over time)",0.62225,0.42665,0.017326
+Cxcl11,0.02673,-0.354548,2.5054697,3,"Direction reversal: downregulated at 7 DPI, upregulated by 60 DPI (sign flip over time)",0.95796,0.724821,0.010949
+Itgax,-1.03104,-3.551033,2.2957898,3,"Direction reversal: downregulated at 7 DPI, upregulated by 60 DPI (sign flip over time)",0.05445,0.000866,0.003675
+Itgal,-1.36868,-1.802316,1.5808289,3,"Direction reversal: downregulated at 7 DPI, upregulated by 60 DPI (sign flip over time)",0.0605,0.035859,0.151148
+Il13,0.3387,-0.077715,2.1175079,3,"Direction reversal: downregulated at 7 DPI, upregulated by 60 DPI (sign flip over time)",0.40036,0.928314,0.010949
+Ifi204,-1.44841,-3.142314,0.7859778,3,"Direction reversal: downregulated at 7 DPI, upregulated by 60 DPI (sign flip over time)",0.02587,0.001079,0.273332
+Ifitm1,-1.39025,-0.399062,1.1411936,3,"Direction reversal: downregulated at 7 DPI, upregulated by 60 DPI (sign flip over time)",0.02632,0.48802,0.02249
+Cxcl1,-2.94076,-1.71595,0.53904,3,"Direction reversal: downregulated at 7 DPI, upregulated by 60 DPI (sign flip over time)",0.02604,0.191565,0.711377
+Ccr2,-0.95769,-0.309445,2.2815171,3,"Direction reversal: downregulated at 7 DPI, upregulated by 60 DPI (sign flip over time)",0.02587,0.631398,0.002705
+Cd163,0.09121,0.521439,2.5366904,3,"Direction reversal: downregulated at 7 DPI, upregulated by 60 DPI (sign flip over time)",0.92575,0.541975,0.011731
+Ccl22,-0.0529,-0.504413,2.2643433,3,"Direction reversal: downregulated at 7 DPI, upregulated by 60 DPI (sign flip over time)",0.93106,0.451603,0.010949
+C4a,-0.45311,-1.773622,1.3915019,3,"Direction reversal: downregulated at 7 DPI, upregulated by 60 DPI (sign flip over time)",0.16584,0.007796,0.01318
+Bcl6,-0.23571,-0.993459,0.7054872,3,"Direction reversal: downregulated at 7 DPI, upregulated by 60 DPI (sign flip over time)",0.41483,0.027994,0.169364
+Abcb1a,-0.08536,-0.480918,2.2029018,3,"Direction reversal: downregulated at 7 DPI, upregulated by 60 DPI (sign flip over time)",0.87826,0.589525,0.029391
+C3,-1.25968,-2.468024,2.8594601,3,"Direction reversal: downregulated at 7 DPI, upregulated by 60 DPI (sign flip over time)",0.10686,0.012234,0.011668
+Ccl2,-0.36355,0.064435,1.505982,3,"Direction reversal: downregulated at 7 DPI, upregulated by 60 DPI (sign flip over time)",0.12416,0.896467,0.01318
+H2-Eb1,0.46401,-0.864749,2.908067,3,"Direction reversal: downregulated at 7 DPI, upregulated by 60 DPI (sign flip over time)",0.26363,0.076023,0.000749
+Defb1,1.22034,0.978179,1.5755301,3,"Direction reversal: downregulated at 7 DPI, upregulated by 60 DPI (sign flip over time)",0.06679,0.354622,0.045765
+Cxcr4,-1.61539,-2.976204,2.3878527,3,"Direction reversal: downregulated at 7 DPI, upregulated by 60 DPI (sign flip over time)",0.02632,0.001845,0.010949
+Cybb,-0.59054,-1.681284,3.0818434,3,"Direction reversal: downregulated at 7 DPI, upregulated by 60 DPI (sign flip over time)",0.393,0.032962,0.007754
+Cd48,0.17097,-0.535853,0.8552058,3,"Direction reversal: downregulated at 7 DPI, upregulated by 60 DPI (sign flip over time)",0.5472,0.108514,0.047569
+Cdkn1a,-0.44497,-0.909484,0.6623415,3,"Direction reversal: downregulated at 7 DPI, upregulated by 60 DPI (sign flip over time)",0.06679,0.060251,0.043988
+Cradd,0.62983,0.198389,1.8457196,3,"Direction reversal: downregulated at 7 DPI, upregulated by 60 DPI (sign flip over time)",0.15043,0.693399,0.003176
+Cd24a,-1.85541,-1.063805,1.9310728,3,"Direction reversal: downregulated at 7 DPI, upregulated by 60 DPI (sign flip over time)",0.02008,0.090274,0.040246
+Fkbp5,0.36487,0.544698,1.2538394,3,"Direction reversal: downregulated at 7 DPI, upregulated by 60 DPI (sign flip over time)",0.19265,0.245144,0.023232
+Cd22,-0.14737,-2.263397,1.500644,3,"Direction reversal: downregulated at 7 DPI, upregulated by 60 DPI (sign flip over time)",0.7971,0.00485,0.048126
+Cd3d,-0.32804,-0.881802,3.0138124,3,"Direction reversal: downregulated at 7 DPI, upregulated by 60 DPI (sign flip over time)",0.7051,0.451603,0.024169
+Cd97,-1.07054,-1.330183,2.2488193,3,"Direction reversal: downregulated at 7 DPI, upregulated by 60 DPI (sign flip over time)",0.11202,0.101914,0.026541
+Cd74,0.38122,-1.121953,2.8573001,3,"Direction reversal: downregulated at 7 DPI, upregulated by 60 DPI (sign flip over time)",0.23243,0.008566,0.00038
+Cd274,-0.74761,-1.53354,0.3181381,3,"Direction reversal: downregulated at 7 DPI, upregulated by 60 DPI (sign flip over time)",0.02632,0.001079,0.312766
+Cd44,-3.30574,-2.862929,2.5631087,3,"Direction reversal: downregulated at 7 DPI, upregulated by 60 DPI (sign flip over time)",0.02587,0.052929,0.106801
+Ccl8,-1.37408,-1.401879,2.8325122,3,"Direction reversal: downregulated at 7 DPI, upregulated by 60 DPI (sign flip over time)",0.11374,0.329872,0.021978
+Nos2,0.27984,0.043279,1.2084018,3,"Direction reversal: downregulated at 7 DPI, upregulated by 60 DPI (sign flip over time)",0.51219,0.961092,0.046507
+Nfkbia,-0.03858,-0.74917,0.9726429,3,"Direction reversal: downregulated at 7 DPI, upregulated by 60 DPI (sign flip over time)",0.92153,0.061392,0.040821
+Nfil3,-0.64661,-1.060938,0.2847143,3,"Direction reversal: downregulated at 7 DPI, upregulated by 60 DPI (sign flip over time)",0.02632,0.012234,0.406685
+Ltb4r1,0.3126,0.15526,1.6417998,3,"Direction reversal: downregulated at 7 DPI, upregulated by 60 DPI (sign flip over time)",0.43261,0.822249,0.017326
+Pdgfrb,-1.57928,-1.06214,0.886361,3,"Direction reversal: downregulated at 7 DPI, upregulated by 60 DPI (sign flip over time)",0.02632,0.239362,0.270458
+Plaur,-0.76505,-1.715802,1.757966,3,"Direction reversal: downregulated at 7 DPI, upregulated by 60 DPI (sign flip over time)",0.05735,0.00849,0.011668
+Phlpp1,0.30241,-0.382855,2.0184224,3,"Direction reversal: downregulated at 7 DPI, upregulated by 60 DPI (sign flip over time)",0.47151,0.508699,0.013638
+Ptgs2,-1.23296,-1.652263,-0.2883121,3,"Direction reversal: downregulated at 7 DPI, upregulated by 60 DPI (sign flip over time)",0.02513,0.002045,0.528692
+Tnfsf12,0.22209,-0.575528,1.4624531,3,"Direction reversal: downregulated at 7 DPI, upregulated by 60 DPI (sign flip over time)",0.48099,0.126445,0.011668
+Tnfsf10,0.34711,0.115633,1.6897588,3,"Direction reversal: downregulated at 7 DPI, upregulated by 60 DPI (sign flip over time)",0.3817,0.866949,0.01318
+Psmd7,0.37482,0.242358,0.7538752,3,"Direction reversal: downregulated at 7 DPI, upregulated by 60 DPI (sign flip over time)",0.13473,0.453164,0.043988
+Tgfb2,0.21648,0.434695,2.2217755,3,"Direction reversal: downregulated at 7 DPI, upregulated by 60 DPI (sign flip over time)",0.7537,0.808969,0.019052
+Tlr2,-0.63168,-1.432642,0.2017133,3,"Direction reversal: downregulated at 7 DPI, upregulated by 60 DPI (sign flip over time)",0.02903,0.001845,0.538288
+H2-Ab1,0.26035,-0.991711,2.5506589,3,"Direction reversal: downregulated at 7 DPI, upregulated by 60 DPI (sign flip over time)",0.49236,0.039492,0.001128
+Fn1,-1.06182,-0.395869,0.9224516,3,"Direction reversal: downregulated at 7 DPI, upregulated by 60 DPI (sign flip over time)",0.02008,0.518816,0.099033
+H2-Aa,0.39545,-0.983214,2.69765,3,"Direction reversal: downregulated at 7 DPI, upregulated by 60 DPI (sign flip over time)",0.23881,0.035859,0.000747
+Ifit2,-0.79817,-2.166094,0.7107559,3,"Direction reversal: downregulated at 7 DPI, upregulated by 60 DPI (sign flip over time)",0.06011,0.001079,0.070836
+Il2rg,-0.36934,-1.171494,0.3453876,3,"Direction reversal: downregulated at 7 DPI, upregulated by 60 DPI (sign flip over time)",0.25397,0.012234,0.45162
+Il1b,-1.51367,-1.983507,1.0825661,3,"Direction reversal: downregulated at 7 DPI, upregulated by 60 DPI (sign flip over time)",0.02632,0.002045,0.045127
+Il1rl2,0.53756,0.02081,1.0891838,3,"Direction reversal: downregulated at 7 DPI, upregulated by 60 DPI (sign flip over time)",0.08576,0.966197,0.029391
+Irak3,-0.60582,-0.694506,1.2445646,3,"Direction reversal: downregulated at 7 DPI, upregulated by 60 DPI (sign flip over time)",0.19563,0.136298,0.045765
+Irf3,0.01297,-0.651214,1.7800135,3,"Direction reversal: downregulated at 7 DPI, upregulated by 60 DPI (sign flip over time)",0.96567,0.202389,0.010949
+Jak3,0.59364,0.684485,0.8970731,3,"Direction reversal: downregulated at 7 DPI, upregulated by 60 DPI (sign flip over time)",0.05906,0.13628,0.033212
+Litaf,-0.05046,-1.333819,1.0660312,3,"Direction reversal: downregulated at 7 DPI, upregulated by 60 DPI (sign flip over time)",0.92472,0.047729,0.078302
+Trem1,-1.93678,-0.625989,3.1680739,3,"Direction reversal: downregulated at 7 DPI, upregulated by 60 DPI (sign flip over time)",0.03741,0.647937,0.011668
+Ptger4,-0.31187,-1.460819,1.1167014,3,"Direction reversal: downregulated at 7 DPI, upregulated by 60 DPI (sign flip over time)",0.54363,0.039492,0.117068
+Pecam1,-0.13206,0.039787,1.6248113,3,"Direction reversal: downregulated at 7 DPI, upregulated by 60 DPI (sign flip over time)",0.7538,0.966197,0.043988
+Vcam1,-0.43856,-1.573767,2.5136283,3,"Direction reversal: downregulated at 7 DPI, upregulated by 60 DPI (sign flip over time)",0.49969,0.069518,0.016685
+Psmb9,0.78369,-0.010535,1.4106,3,"Direction reversal: downregulated at 7 DPI, upregulated by 60 DPI (sign flip over time)",0.02903,0.981449,0.011668
+Slamf7,-2.01974,-2.685056,3.903649,3,"Direction reversal: downregulated at 7 DPI, upregulated by 60 DPI (sign flip over time)",0.15348,0.114236,0.043988
+S100a9,-0.8013,0.696937,3.8162731,3,"Direction reversal: downregulated at 7 DPI, upregulated by 60 DPI (sign flip over time)",0.5968,0.687559,0.043988
+S100a8,-1.24816,0.15581,4.5326694,3,"Direction reversal: downregulated at 7 DPI, upregulated by 60 DPI (sign flip over time)",0.393,0.944268,0.028096
+Jak1,0.72351,-0.160426,0.3219175,4,Biphasic/oscillating pattern without a consistent monotonic direction,0.02527,0.576581,0.265449
+Irf1,0.39931,-1.091296,-0.4161519,4,Biphasic/oscillating pattern without a consistent monotonic direction,0.21339,0.022111,0.325587
+Il13ra1,0.85884,-0.125841,0.5454437,4,Biphasic/oscillating pattern without a consistent monotonic direction,0.02632,0.774313,0.152942
+Il18,0.82005,0.069233,0.388592,4,Biphasic/oscillating pattern without a consistent monotonic direction,0.03843,0.906534,0.420367
+Icam1,0.25473,-1.08239,-0.4920998,4,Biphasic/oscillating pattern without a consistent monotonic direction,0.31029,0.038459,0.1816
+Cd83,0.31277,-1.352931,-0.0554636,4,Biphasic/oscillating pattern without a consistent monotonic direction,0.2756,0.005732,0.907325
+Crlf2,-0.0516,-1.107956,0.2414859,4,Biphasic/oscillating pattern without a consistent monotonic direction,0.86427,0.0087,0.567405
+Ctss,0.65662,-0.70311,0.092213,4,Biphasic/oscillating pattern without a consistent monotonic direction,0.02966,0.041194,0.827175
+Ccrl2,-0.06513,-1.229174,-0.1616022,4,Biphasic/oscillating pattern without a consistent monotonic direction,0.84717,0.007796,0.750182
+B2m,0.46304,-1.418464,0.1924952,4,Biphasic/oscillating pattern without a consistent monotonic direction,0.05648,0.001862,0.543494
+Bst2,-0.00269,-0.778308,0.0687467,4,Biphasic/oscillating pattern without a consistent monotonic direction,0.98973,0.012234,0.859252
+Ccl4,0.0175,-1.061431,-0.2335087,4,Biphasic/oscillating pattern without a consistent monotonic direction,0.94937,0.025596,0.658411
+C1qa,0.53375,-0.437373,0.0209315,4,Biphasic/oscillating pattern without a consistent monotonic direction,0.03357,0.101914,0.946987
+Icam4,-0.12168,-1.333455,0.4687776,4,Biphasic/oscillating pattern without a consistent monotonic direction,0.71096,0.04275,0.273789
+H2-DMa,0.6323,-0.089776,0.1691269,4,Biphasic/oscillating pattern without a consistent monotonic direction,0.0345,0.816905,0.61827
+Ifih1,0.45217,-1.583396,0.1652122,4,Biphasic/oscillating pattern without a consistent monotonic direction,0.13037,0.011587,0.711377
+Ets1,0.79073,0.444508,0.6029673,4,Biphasic/oscillating pattern without a consistent monotonic direction,0.02587,0.197837,0.098975
+Cd14,-0.03848,-0.886525,0.1796032,4,Biphasic/oscillating pattern without a consistent monotonic direction,0.90464,0.015048,0.671185
+Ccl3,0.12967,-0.895823,-0.0570302,4,Biphasic/oscillating pattern without a consistent monotonic direction,0.60173,0.032412,0.907325
+Cd34,0.52238,-0.234025,0.2960662,4,Biphasic/oscillating pattern without a consistent monotonic direction,0.03741,0.48802,0.428561
+Cd9,0.2619,-0.748917,0.1342018,4,Biphasic/oscillating pattern without a consistent monotonic direction,0.25753,0.025596,0.711377
+Plau,-0.34424,-1.087378,-0.8037842,4,Biphasic/oscillating pattern without a consistent monotonic direction,0.15358,0.021922,0.03256
+Stat1,0.29593,-0.779401,0.5215206,4,Biphasic/oscillating pattern without a consistent monotonic direction,0.21931,0.041194,0.152301
+Mapkapk2,-0.42942,-1.163754,-0.2449851,4,Biphasic/oscillating pattern without a consistent monotonic direction,0.0828,0.010002,0.460225
+Tnfaip3,0.01636,-1.096436,0.0992943,4,Biphasic/oscillating pattern without a consistent monotonic direction,0.95796,0.024109,0.877844
+Smad5,0.74089,0.07006,0.5260678,4,Biphasic/oscillating pattern without a consistent monotonic direction,0.03242,0.889608,0.264165
+Stat5b,0.68683,0.254972,0.8888354,4,Biphasic/oscillating pattern without a consistent monotonic direction,0.03843,0.508699,0.043988
+Relb,0.37794,-0.991468,-0.2537037,4,Biphasic/oscillating pattern without a consistent monotonic direction,0.19762,0.025596,0.518179
+Socs3,0.66712,0.376399,0.5249189,4,Biphasic/oscillating pattern without a consistent monotonic direction,0.03586,0.329872,0.264165
+Trem2,0.62503,-0.283241,0.2036633,4,Biphasic/oscillating pattern without a consistent monotonic direction,0.03741,0.400419,0.609703

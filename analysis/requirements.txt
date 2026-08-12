@@ -1,0 +1,12 @@
+# Exact package versions used to generate results/ and figures/ in this
+# analysis run (Python 3.11.15). Install with:
+#   pip install -r analysis/requirements.txt
+pandas==2.3.3
+numpy==2.4.6
+scipy==1.17.1
+scikit-learn==1.9.0
+matplotlib==3.11.1
+seaborn==0.13.2
+statsmodels==0.14.6
+adjustText==1.4.0
+matplotlib_venn==1.1.2

@@ -1,0 +1,8 @@
+region,n_genes,genes
+all_three,0,
+7DPI_and_14DPI_not_60DPI,9,Cd274;Cxcr4;Ifi204;Il1b;Lilrb4;Nfil3;Pdcd1;Ptgs2;Tlr2
+7DPI_and_60DPI_not_14DPI,0,
+14DPI_and_60DPI_not_7DPI,2,Csf1;Plau
+unique_7DPI,14,Bst1;Ccr2;Cd24a;Cd36;Cd44;Cxcl1;Fn1;Ifitm1;Il1rn;Msr1;Pdgfrb;Tgfbi;Tnf;Trem1
+unique_14DPI,37,B2m;Bcl3;Bcl6;Bst2;C3;C4a;Ccl3;Ccl4;Ccl5;Ccrl2;Cd14;Cd22;Cd74;Cd83;Cd9;Crlf2;Ctss;Cybb;H2-Aa;H2-Ab1;Hif1a;Icam1;Icam4;Ifi35;Ifih1;Ifit2;Il2rg;Irf1;Itgal;Itgax;Litaf;Mapkapk2;Plaur;Ptger4;Relb;Stat1;Tnfaip3
+unique_60DPI,23,Abl1;Batf;C1qbp;Casp1;Cebpb;Cfh;Csf2rb;Fcgr1;Fcgr3;Fcgr4;Icosl;Ikzf4;Il17ra;Il21r;Irf8;Itgb2;Lilra5;Ly86;Map4k4;Nfkb1;Psmb7;Ptpn2;Tbk1

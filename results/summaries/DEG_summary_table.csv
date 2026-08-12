@@ -1,0 +1,4 @@
+timepoint,total_genes_tested,total_significant,n_upregulated,n_downregulated,pct_significant
+7 DPI,338,123,100,23,36.39
+14 DPI,327,53,5,48,16.21
+60 DPI,318,78,53,25,24.53

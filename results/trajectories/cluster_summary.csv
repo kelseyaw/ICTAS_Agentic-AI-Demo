@@ -1,0 +1,5 @@
+cluster,n_genes,mean_logFC_7DPI,mean_logFC_14DPI,mean_logFC_60DPI,pattern_description,representative_genes
+1,99,0.782,0.226,-0.512,"Direction reversal: upregulated at 7 DPI, downregulated by 60 DPI (sign flip over time)","Icosl, Irf8, Ccl6, Cd164, Cmklr1"
+3,65,-0.482,-0.907,1.733,"Direction reversal: downregulated at 7 DPI, upregulated by 60 DPI (sign flip over time)","Il13, Nos2, Cxcl12, Ccl22, Il1b"
+4,30,0.34,-0.684,0.131,Biphasic/oscillating pattern without a consistent monotonic direction,"Ccl4, Cd83, Cd34, Ccl3, Il13ra1"
+2,4,-1.46,0.49,0.649,"Direction reversal: downregulated at 7 DPI, upregulated by 60 DPI (sign flip over time)","Tgfbi, Msr1, Bst1, Cd36"
